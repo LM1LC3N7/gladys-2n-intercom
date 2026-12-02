@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-02
+
 ### Security
 
 - `ws` 8.23.1 in the lock (GHSA-37g9-w4hg-h9qr, memory exhaustion from unbounded pong replies; dependency of the integration SDK).
@@ -34,5 +36,6 @@ the notes of the version's GitHub Release.
 - Digest: one exchange at a time per intercom, without a held channel read
   ever blocking the openings.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-2n-intercom/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-2n-intercom/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/LM1LC3N7/gladys-2n-intercom/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-2n-intercom/releases/tag/v0.1.1
