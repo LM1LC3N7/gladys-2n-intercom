@@ -121,3 +121,5 @@ ouvrirait la porte sur ce déclencheur ne boucle pas).
 
 Code et suivi : <https://github.com/LM1LC3N7/gladys-2n-intercom>. Manuel de l'API :
 <https://wiki.2n.com/hip/hapi/latest/en>.
+
+2N et son logo sont des marques de 2N Telecommunications. Cette intégration est non officielle, sans lien avec 2N Telecommunications ni approuvée par 2N Telecommunications.

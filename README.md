@@ -31,5 +31,6 @@ official "2N IP HTTP API" manual (<https://wiki.2n.com/hip/hapi/latest/en>), no 
 
 ## License
 
-Apache-2.0, see [LICENSE](LICENSE). 2N is a trademark of its owner, used here only to say which devices
-the integration talks to.
+Apache-2.0, see [LICENSE](LICENSE).
+
+2N and its logo are trademarks of 2N Telecommunications. This integration is unofficial and is not affiliated with, endorsed or sponsored by 2N Telecommunications.

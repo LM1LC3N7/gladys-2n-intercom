@@ -115,3 +115,5 @@ this trigger does not loop).
 
 Code and issues: <https://github.com/LM1LC3N7/gladys-2n-intercom>. API manual:
 <https://wiki.2n.com/hip/hapi/latest/en>.
+
+2N and its logo are trademarks of 2N Telecommunications. This integration is unofficial and is not affiliated with, endorsed or sponsored by 2N Telecommunications.

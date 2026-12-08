@@ -2,6 +2,7 @@
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; no logo or brand clause in https://www.2n.com/en-US/general-terms-and-conditions/ ; logo from the site header https://www.2n.com/-/media/Images/Web/Logos/2N-logo.svg
 - 2026-11-15 — Version 0.1.0 set by hand (package.json, lock, manifest, docker_image); the Release workflow
   owns it from now on. SDK `^0.16.0` (latest published on 2026-11-15). Gladys 5.3.3 is the latest core;
   `gladys_version` `>=5.1.0` (scene triggers), no `countries` (2N sells worldwide), no `keywords`.

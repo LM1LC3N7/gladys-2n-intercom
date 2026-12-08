@@ -13,5 +13,4 @@ installed from npm.
 The test certificates of `test/fixtures` come from the gladys-testkit of the
 same author (Apache-2.0); they are test material only, not in the image.
 
-2N is a trademark of its owner, named only to say which devices the
-integration talks to. This project is not affiliated with 2N.
+2N and its logo are trademarks of 2N Telecommunications. This integration is unofficial and is not affiliated with, endorsed or sponsored by 2N Telecommunications.

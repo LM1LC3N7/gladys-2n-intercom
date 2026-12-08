@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Cover: the official logo of 2N (with its trademark notice)
+
 ## [0.1.2] - 2026-12-02
 
 ### Security
